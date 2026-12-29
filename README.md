@@ -45,6 +45,10 @@ The 2023 Turkish general election is a good test case. Social media played a hug
 
 To reproduce: `pip install -r requirements.txt`, run the scripts in `src/`, then the notebooks. `03_load_twitter.py` needs the Dataverse files, which are not stored here.
 
+## AI Usage
+
+Claude (Anthropic) was used for coding, data analysis and figures in this project.
+
 ## Reference
 
 Najafi, A., Mugurtay, N., Zouzou, Y., Demirci, E., Demirkiran, S., Karadeniz, H. A., & Varol, O. (2024). First public dataset to study 2023 Turkish general election. *Scientific Reports*, 14, 8794. https://doi.org/10.1038/s41598-024-58006-w
