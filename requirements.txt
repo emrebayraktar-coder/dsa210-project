@@ -1,0 +1,5 @@
+pandas
+pyreadr
+scipy
+matplotlib
+requests
