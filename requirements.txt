@@ -3,3 +3,5 @@ pyreadr
 scipy
 matplotlib
 requests
+numpy
+jupyter

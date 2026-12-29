@@ -33,14 +33,17 @@ The 2023 Turkish general election is a good test case. Social media played a hug
 3. **Hypothesis testing:** correlation analysis (Pearson / Spearman) and statistical tests between online signals and vote shares.
 4. **(Optional) Modeling:** a simple regression model to check whether Twitter features explain variation in vote shares across provinces.
 
-## Repository Structure (planned)
+## Repository Structure
 
 ```
-├── data/          # raw and processed data (or download instructions)
-├── notebooks/     # analysis notebooks
+├── data/          # raw and processed data, see data/SOURCES.md
+├── src/           # cleaning scripts, run in numeric order
+├── notebooks/     # analysis notebooks (01_eda.ipynb)
 ├── figures/       # generated plots
 └── README.md
 ```
+
+To reproduce: `pip install -r requirements.txt`, run the scripts in `src/`, then the notebooks. `03_load_twitter.py` needs the Dataverse files, which are not stored here.
 
 ## Reference
 
