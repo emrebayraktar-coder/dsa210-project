@@ -24,7 +24,9 @@ d = d.rename(columns={"Kayitli_Secmen_Sayisi": "registered", "Oy_Kullanan_Secmen
 p = list(PARTIES.values())
 prov = d.groupby("province")[["registered", "voted", "valid"] + p].sum()
 for c in p:
-    prov[c + "_pct"] = 100 * prov[c] / prov["valid"]
+    # Zero votes in a whole province means the party had no list there (e.g. CHP and IYI ran
+    # joint lists in some provinces), so the share is missing, not 0%.
+    prov[c + "_pct"] = (100 * prov[c] / prov["valid"]).where(prov[c] > 0)
 prov["turnout_pct"] = 100 * prov["voted"] / prov["registered"]
 assert len(prov) == 81, len(prov)
 assert (prov[p].sum(axis=1) <= prov["valid"]).all()
